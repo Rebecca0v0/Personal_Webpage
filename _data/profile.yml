@@ -35,6 +35,11 @@ education:
   position: B.S. in Mathematics and Information Engineering
   date: Sep. 2020 - Jul. 2025
 
+- name: Rice University
+  #logo: /assets/images/badges/cuhk.png
+  position: Exchange Student
+  date: Jan. 2023 - May 2023
+
 # experience:
 # - name: Peking University
 #   logo: /assets/images/badges/PKU_red.png
