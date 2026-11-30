@@ -25,7 +25,7 @@ short_bio: >-
     I graduated from The Chinese University of Hong Kong with First Class Honours in Mathematics and Information Engineering.
   </p>
 
-portrait_url: /assets/images/photos/portrait.jpg
+portrait_url: /assets/images/potrait.jpg
 # portrait_caption: >-
 #  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
 
@@ -36,7 +36,7 @@ education:
   date: Sep. 2020 - Jul. 2025
 
 - name: Rice University
-  logo: /assets/images/badges/rice.png
+  logo: /assets/images/badges/rice.jpg
   position: Exchange Student
   date: Jan. 2023 - May 2023
 
