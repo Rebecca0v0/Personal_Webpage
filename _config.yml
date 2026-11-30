@@ -39,3 +39,29 @@ collections:
   - news
   - showcase
   - posts
+
+# Keep template examples in the repository, but omit them from the website.
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - _news/2022-lorem.md
+  - _news/2023-news1.md
+  - _news/2023-news2.md
+  - _news/2024-news1.md
+  - _news/2024-news2.md
+  - _news/2024-news3.md
+  - _posts/2024-01-01-blog-post-1.md
+  - _posts/2025-01-01-blog-post-2.md
+  - _posts/2026-03-17-acknowledgement.md
+  - _publications/2023/2023-pub-example-1.md
+  - _publications/2023/2023-pub-example-2.md
+  - _publications/2023/2023-pub-example-no-cover.md
+  - _publications/2024/2024-pub-example-3.md
